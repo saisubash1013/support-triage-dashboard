@@ -1,7 +1,7 @@
 # Customer Support Triage Dashboard
 
 **Live Demo:** https://support-triage-dashboard.web.app  
-**GitHub Repo:** *(add your repo link here)*
+**GitHub Repo:** *https://github.com/saisubash1013/support-triage-dashboard*
 
 ---
 
